@@ -54,7 +54,7 @@ ram.runtime = "50M"
 [resources]
     [resources.sources.main]
     url = "https://framagit.org/fiat-tux/hat-softwares/lufi/-/archive/0.07.5/lufi-0.07.5.tar.bz2"
-    sha256 = "558e5b803074fd960f09d393e3c1656f8d4324dc12749aae6e4d7f979d1bd6e6"
+    sha256 = "d616d287ded557b728923fce54e3c8646534bde1249ee157bdb2ff7ed7cf8062"
     autoupdate.strategy = "latest_gitlab_release"
 
     [resources.system_user]
